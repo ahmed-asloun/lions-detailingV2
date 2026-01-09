@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lions Aufbereitung | Premium Car Detailing</title>
+    <meta name="description" content="Luxury car detailing services with showroom-quality finishes. Paint-safe treatments using premium products for your vehicle's ultimate wellness experience.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="velvet-glove.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <img 
+                src="Images/Logo_klein.png" 
+                alt="Lions Aufbereitung Logo"
+                class="logo-img"
+            >
+        </a>
+
+        <div class="nav-links">
+            <a href="#services">Services</a>
+            <a href="#packages">Packages</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <button class="mobile-menu-btn">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 12h18M3 6h18M3 18h18"/>
+            </svg>
+        </button>
+    </nav>
+
+    <div class="mobile-menu">
+        <div class="mobile-menu-links">
+            <a href="#services">Services</a>
+            <a href="#packages">Packages</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+
+    <section class="hero">
+        <h1 class="scroll-animate">Automotive Perfection</h1>
+        <p class="scroll-animate">Premium detailing services that transform your vehicle into a showroom masterpiece</p>
+        <div class="hero-btns">
+            <a href="#contact" class="btn btn-primary scroll-animate">Book Your Detail</a>
+            <a href="#packages" class="btn btn-outline scroll-animate">View Packages</a>
+        </div>
+    </section>
+
+    <div class="trust-strip">
+        <div class="trust-items">
+            <div class="trust-item scroll-animate">
+                <span class="trust-icon">★</span>
+                <span>5.0 Rating (200+ Reviews)</span>
+            </div>
+            <div class="trust-item scroll-animate">
+                <span class="trust-icon">✓</span>
+                <span>Fully Insured</span>
+            </div>
+            <div class="trust-item scroll-animate">
+                <span class="trust-icon">♻</span>
+                <span>Paint-Safe Products</span>
+            </div>
+            <div class="trust-item scroll-animate">
+                <span class="trust-icon">✧</span>
+                <span>Showroom Finish</span>
+            </div>
+        </div>
+    </div> 
+
+    <section id="services">
+        <div class="section-title scroll-animate">
+            <h2>Our Services</h2>
+            <p>Premium treatments designed to restore and protect your vehicle's beauty</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card scroll-animate">
+                <div class="service-icon">✧</div>
+                <h3>Exterior Detailing</h3>
+                <p>Complete exterior wash, clay bar treatment, polish and wax for a showroom shine that lasts.</p>
+                <a href="#contact" class="btn btn-outline">Learn More</a>
+            </div>
+            <div class="service-card scroll-animate">
+                <div class="service-icon">✧</div>
+                <h3>Interior Detailing</h3>
+                <p>Deep clean and conditioning of all surfaces, including leather treatment and odor elimination.</p>
+                <a href="#contact" class="btn btn-outline">Learn More</a>
+            </div>
+            <div class="service-card scroll-animate">
+                <div class="service-icon">✧</div>
+                <h3>Ceramic Coating</h3>
+                <p>Premium ceramic protection that repels dirt and water while maintaining a brilliant shine.</p>
+                <a href="#contact" class="btn btn-outline">Learn More</a>
+            </div>
+            <div class="service-card scroll-animate">
+                <div class="service-icon">✧</div>
+                <h3>Paint Correction</h3>
+                <p>Professional removal of swirl marks, scratches and oxidation for flawless paintwork.</p>
+                <a href="#contact" class="btn btn-outline">Learn More</a>
+            </div>
+            <div class="service-card scroll-animate">
+                <div class="service-icon">✧</div>
+                <h3>Leather Restoration</h3>
+                <p>Specialized cleaning and conditioning to revive and protect your leather surfaces.</p>
+                <a href="#contact" class="btn btn-outline">Learn More</a>
+            </div>
+            <div class="service-card scroll-animate">
+                <div class="service-icon">✧</div>
+                <h3>Headlight Restoration</h3>
+                <p>Remove yellowing and cloudiness to restore clarity and improve nighttime visibility.</p>
+                <a href="#contact" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="packages" style="background-color: var(--surface-dark);">
+    <div class="section-title scroll-animate">
+        <h2>Pakete</h2>
+        <p>Wählen Sie das passende Paket für Ihr Fahrzeug</p>
+    </div>
+
+    <div class="packages-container">
+        <div class="packages-grid packages-grid--many">
+
+        <!-- Außenwäsche -->
+        <div class="package-card scroll-animate">
+            <h3>Außenwäsche PKW</h3>
+            <div class="package-price">34,90 €</div>
+            <button class="btn btn-outline" onclick="selectPackage('Außenwäsche PKW (34,90 €)')">Anfragen</button>
+        </div>
+
+        <div class="package-card scroll-animate">
+            <h3>Außenwäsche SUV</h3>
+            <div class="package-price">44,90 €</div>
+            <button class="btn btn-outline" onclick="selectPackage('Außenwäsche SUV (44,90 €)')">Anfragen</button>
+        </div>
+
+        <div class="package-card scroll-animate">
+            <h3>Außenwäsche Großraum Auto</h3>
+            <div class="package-price">55,90 €</div>
+            <button class="btn btn-outline" onclick="selectPackage('Außenwäsche Großraum Auto (55,90 €)')">Anfragen</button>
+        </div>
+
+        <!-- Innen & Außen -->
+        <div class="package-card featured scroll-animate">
+            <h3>Innen & Außenwäsche PKW</h3>
+            <div class="package-price">69,90 €</div>
+            <button class="btn btn-primary" onclick="selectPackage('Innen & Außenwäsche PKW (69,90 €)')">Anfragen</button>
+        </div>
+
+        <div class="package-card scroll-animate">
+            <h3>Innen & Außenwäsche SUV</h3>
+            <div class="package-price">99,90 €</div>
+            <button class="btn btn-outline" onclick="selectPackage('Innen & Außenwäsche SUV (99,90 €)')">Anfragen</button>
+        </div>
+
+        <div class="package-card scroll-animate">
+            <h3>Innen & Außenwäsche Großraumfahrzeug</h3>
+            <div class="package-subtitle">Vito, G-Klasse (7 Sitze)</div>
+            <div class="package-price">119,90 €</div>
+            <button class="btn btn-outline" onclick="selectPackage('Innen & Außenwäsche Großraumfahrzeug (119,90 €)')">Anfragen</button>
+        </div>
+
+        <!-- Innen -->
+        <div class="package-card scroll-animate">
+            <h3>Innenreinigung PKW</h3>
+            <div class="package-price">34,90 €</div>
+            <button class="btn btn-outline" onclick="selectPackage('Innenreinigung PKW (34,90 €)')">Anfragen</button>
+        </div>
+
+        <div class="package-card scroll-animate">
+            <h3>Innenreinigung SUV</h3>
+            <div class="package-price">49,90 €</div>
+            <button class="btn btn-outline" onclick="selectPackage('Innenreinigung SUV (49,90 €)')">Anfragen</button>
+        </div>
+
+        <div class="package-card scroll-animate">
+            <h3>Innenreinigung Großraum</h3>
+            <div class="package-price">64,90 €</div>
+            <button class="btn btn-outline" onclick="selectPackage('Innenreinigung Großraum (64,90 €)')">Anfragen</button>
+        </div>
+
+        <!-- Aufbereitung -->
+        <div class="package-card scroll-animate">
+            <h3>Lackpolitur Hochglanz</h3>
+            <div class="package-price">ab 219 €</div>
+            <button class="btn btn-outline" onclick="selectPackage('Lackpolitur Hochglanz (ab 219 €)')">Anfragen</button>
+        </div>
+
+        <div class="package-card scroll-animate">
+            <h3>Lackaufbereitung</h3>
+            <div class="package-price">ab 290 €</div>
+            <button class="btn btn-outline" onclick="selectPackage('Lackaufbereitung (ab 290 €)')">Anfragen</button>
+        </div>
+
+        <div class="package-card scroll-animate">
+            <h3>Leasingrückläufer</h3>
+            <div class="package-price">ab 535 €</div>
+            <button class="btn btn-outline" onclick="selectPackage('Leasingrückläufer (ab 535 €)')">Anfragen</button>
+        </div>
+
+        <!-- Keramik -->
+        <div class="package-card scroll-animate">
+            <h3>Keramikversiegelung</h3>
+            <div class="package-price">Preis auf Anfrage</div>
+            <button class="btn btn-outline" onclick="selectPackage('Keramikversiegelung (Preis auf Anfrage)')">Anfragen</button>
+        </div>
+
+        <!-- Polster -->
+        <div class="package-card scroll-animate">
+            <h3>Polsterreinigung Sitze</h3>
+            <div class="package-price">ab 34,90 €</div>
+            <button class="btn btn-outline" onclick="selectPackage('Polsterreinigung Sitze (ab 34,90 €)')">Anfragen</button>
+        </div>
+
+        </div>
+    </div>
+    </section>
+
+
+    <section id="gallery">
+        <div class="section-title scroll-animate">
+            <h2>Our Work</h2>
+            <p>See the transformation we deliver for every vehicle</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item scroll-animate">
+                <img 
+                    src="Images/Gallery/1.png" 
+                    alt="Luxury car detailing in Dortmund – Lions Aufbereitung"
+                    loading="lazy"
+                    data-lightbox="gallery"
+                >
+            </div>
+            <div class="gallery-item scroll-animate">
+                <img 
+                    src="Images/Gallery/2.png" 
+                    alt="Luxury car detailing in Dortmund – Lions Aufbereitung"
+                    loading="lazy"
+                    data-lightbox="gallery"
+                >
+            </div>
+            <div class="gallery-item scroll-animate">
+                <img 
+                    src="Images/Gallery/3.png" 
+                    alt="Luxury car detailing in Dortmund – Lions Aufbereitung"
+                    loading="lazy"
+                    data-lightbox="gallery"
+                >
+            </div>
+            <div class="gallery-item scroll-animate">
+                <img 
+                    src="Images/Gallery/4.png" 
+                    alt="Luxury car detailing in Dortmund – Lions Aufbereitung"
+                    loading="lazy"
+                    data-lightbox="gallery"
+                >
+            </div>
+            <div class="gallery-item scroll-animate">
+                <img 
+                    src="Images/Gallery/5.png" 
+                    alt="Luxury car detailing in Dortmund – Lions Aufbereitung"
+                    loading="lazy"
+                    data-lightbox="gallery"
+                >
+            </div>
+            <div class="gallery-item scroll-animate">
+                <img 
+                    src="Images/Gallery/6.png" 
+                    alt="Luxury car detailing in Dortmund – Lions Aufbereitung"
+                    loading="lazy"
+                    data-lightbox="gallery"
+                >
+            </div>
+            <div class="gallery-item scroll-animate">
+                <img 
+                    src="Images/Gallery/7.png" 
+                    alt="Luxury car detailing in Dortmund – Lions Aufbereitung"
+                    loading="lazy"
+                    data-lightbox="gallery"
+                >
+            </div>
+            <div class="gallery-item scroll-animate">
+                <img 
+                    src="Images/Gallery/8.png" 
+                    alt="Luxury car detailing in Dortmund – Lions Aufbereitung"
+                    loading="lazy"
+                    data-lightbox="gallery"
+                >
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" style="background-color: var(--surface-dark);">
+        <div class="section-title scroll-animate">
+            <h2>Client Testimonials</h2>
+            <p>What our clients say about our detailing services</p>
+        </div>
+        <div class="testimonials-container">
+            <div class="testimonial-slider">
+                <div class="testimonial-track">
+
+                    <!-- Review 1 -->
+                    <div class="testimonial-card scroll-animate">
+                        <div class="testimonial-content">
+                        “Just superb! Excellent quality and veeeeery friendly co-owner! Definitely worth a visit!”
+                        </div>
+                        <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Max Buzevskiy</h4>
+                        </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="testimonial-card scroll-animate">
+                        <div class="testimonial-content">
+                        “Great car wash. Super nice staff”
+                        </div>
+                        <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Iyad</h4>
+                        </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="testimonial-card scroll-animate">
+                        <div class="testimonial-content">
+                        “The initial phone call was super friendly. I needed quick help cleaning the headliner. They made everything possible, and I was able to bring my car in the very next day.
+                        During the consultation, they were open-minded and warned me that the stains might be too deeply embedded in the fabric.
+                        I was able to pick up my car that afternoon – and they gave it their all: All the stains were completely removed, and the additional interior cleaning was worth it.”
+                        </div>
+                        <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Nicol</h4>
+                        </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 4 -->
+                    <div class="testimonial-card scroll-animate">
+                        <div class="testimonial-content">
+                        “I brought my BMW Mini in for a complete service,
+                        so I could sell it at a high price.
+                        The car looked absolutely fantastic, both inside and out. Like new.
+                        I'm more than satisfied and am now a regular customer.
+                        The employees and the manager are very friendly, attentive, helpful, and accommodating to all my requests. Top notch”
+                        </div>
+                        <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Anja</h4>
+                        </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 5 -->
+                    <div class="testimonial-card scroll-animate">
+                        <div class="testimonial-content">
+                        “What’s happening with the car here is simply amazing. I highly recommend this company. 
+                        Great people, great work. The car looked like it had just left the factory.”
+                        </div>
+                        <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Dominik Zamorin</h4>
+                        </div>
+                        </div>
+                    </div>
+
+                    <!-- Review 6 -->
+                    <div class="testimonial-card scroll-animate">
+                        <div class="testimonial-content">
+                            “Friendly and helpful staff. I received very professional advice and left my car there immediately. Excellent value for money considering the great work. I will definitely go there again. Thank you to the team!”
+                        </div>
+                        <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Frank</h4>
+                        </div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+            </div>
+            <div class="testimonial-nav" aria-label="Testimonial navigation"></div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="section-title scroll-animate">
+            <h2>Frequently Asked Questions</h2>
+            <p>Answers to common questions about our detailing services</p>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item scroll-animate">
+                <div class="faq-question">
+                    <h3>How often should I get my car detailed?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>We recommend a full detail every 4-6 months to maintain your vehicle's appearance and protection. For vehicles with ceramic coating, maintenance details every 3-4 months will keep the coating performing at its best.</p>
+                </div>
+            </div>
+            <div class="faq-item scroll-animate">
+                <div class="faq-question">
+                    <h3>How long does a detailing service take?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Service times vary by package: Essential (2-3 hours), Premium (4-5 hours), Signature (6-8 hours). Paint correction and ceramic coating services may require overnight curing for best results.</p>
+                </div>
+            </div>
+            <div class="faq-item scroll-animate">
+                <div class="faq-question">
+                    <h3>Is ceramic coating worth the investment?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Absolutely. Ceramic coating provides superior protection against UV rays, chemical stains, and minor scratches while making your car easier to clean. It maintains your vehicle's shine far longer than traditional waxes.</p>
+                </div>
+            </div>
+            <div class="faq-item scroll-animate">
+                <div class="faq-question">
+                    <h3>Do you offer mobile detailing services?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, we offer premium mobile detailing for clients within our service area. Our mobile team brings all the same equipment and products we use in our studio for a complete detailing experience at your location.</p>
+                </div>
+            </div>
+            <div class="faq-item scroll-animate">
+                <div class="faq-question">
+                    <h3>What's your cancellation policy?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>We require 24 hours notice for cancellations or rescheduling. Appointments cancelled with less than 24 hours notice may be subject to a cancellation fee of 50% of the service cost.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="section-title scroll-animate">
+            <h2>Contact Us</h2>
+            <p>Ready to give your vehicle the Velvet Glove treatment?</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-card scroll-animate">
+                    <div class="contact-icon">✉</div>
+                    <div class="contact-text">
+                        <h3>Email</h3>
+                        <a href="mailto:info@xxxx.com">info@xxxx.com</a>
+                    </div>
+                </div>
+                <div class="contact-card scroll-animate">
+                    <div class="contact-icon">✆</div>
+                    <div class="contact-text">
+                        <h3>Phone</h3>
+                        <a href="tel:+491632242611">(555) 123-4567</a>
+                    </div>
+                </div>
+                <div class="contact-card scroll-animate">
+                    <div class="contact-icon">
+                    <svg class="icon-gold" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9"></circle>
+                        <path d="M12 7v6l4 2"></path>
+                    </svg>
+                    </div>
+
+                    <div class="contact-text">
+                        <h3>Hours</h3>
+                        <p>Monday – Friday: 9:00 – 18:00</p>
+                        <p>Saturday: 9:00 – 16:00</p>
+                        <p>Sunday: Closed</p>
+                    </div>
+                </div>
+                <div class="contact-card scroll-animate">
+                <div class="contact-icon">
+                <svg class="icon-gold" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 22s7-7 7-12a7 7 0 1 0-14 0c0 5 7 12 7 12z"></path>
+                    <circle cx="12" cy="10" r="2.5"></circle>
+                </svg>
+                </div>
+
+                    <div class="contact-text">
+                        <h3>Location</h3>
+                            <a
+                            href="https://www.google.com/maps/place/Lions+Aufbereitung/data=!4m2!3m1!1s0x0:0x7b33a030a1b700ab?sa=X&ved=1t:2428&ictx=111"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            >
+                            <p>Hannöversche Str. 5a</p>
+                            <p>44143 Dortmund, Germany</p>
+                            </a>
+
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form scroll-animate">
+                <form
+                    action="https://docs.google.com/forms/d/e/1FAIpQLSdMo4hVRjiz-WDl9YVBr_9jEdNUXMYEWy8MMKUcLM383st8og/formResponse"
+                    method="POST"
+                    target="hidden_iframe"
+                    onsubmit="submitted=true;"
+                >
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" name="entry.1122505124" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="text" name="entry.1811852338" class="form-control" required>
+
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="text" name="entry.1985023103" class="form-control" required>
+
+                    </div>
+                    <div class="form-group">
+                        <label for="vehicle">Vehicle Model</label>
+                        <input type="text" name="entry.976276727" class="form-control" required>
+
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Service Request</label>
+                        <input type="text" name="entry.1226935710" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Request Appointment</button>
+                    <iframe
+                        name="hidden_iframe"
+                        style="display:none;"
+                        onload="if(submitted){window.location='thank-you.html';}"
+                        >
+                    </iframe>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <a href="#" class="logo">
+            <img 
+                src="Images/Logo_klein.png" 
+                alt="Lions Aufbereitung Logo"
+                class="logo-img"
+            >
+        </a>
+
+        <div class="footer-links">
+            <a href="#services">Services</a>
+            <a href="#packages">Packages</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="social-links">
+            <a href="#" class="social-link">f</a>
+            <a href="#" class="social-link">in</a>
+            <a href="#" class="social-link">ig</a>
+            <a href="#" class="social-link">yt</a>
+        </div>
+        <p class="copyright">© 2023 Lions Aufbereitung. All rights reserved.</p>
+    </footer>
+
+    <div class="back-to-top">
+        ↑
+    </div>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "AutoDetailing",
+        "name": "Lions Aufbereitung",
+        "image": "http://static.photos/automotive/1200x630/1",
+        "@id": "",
+        "url": "https://www.xxxx.com",
+        "telephone": "+491632242611",
+        "address": {
+        "streetAddress": "Hannöversche Str. 5a",
+        "addressLocality": "Dortmund",
+        "postalCode": "44143",
+        "addressCountry": "DE"
+        },
+
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 34.052235,
+            "longitude": -118.243683
+        },
+        "openingHoursSpecification": [
+        {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+            ],
+            "opens": "09:00",
+            "closes": "18:00"
+        },
+        {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "16:00"
+        }
+        ]
+        "sameAs": [
+            "https://www.facebook.com/xxxx",
+            "https://www.instagram.com/xxxx",
+            "https://www.youtube.com/xxxx"
+        ]
+    }
+    </script>
+    <!-- LIGHTBOX MODAL -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+
+    <div class="lightbox__panel" role="dialog" aria-modal="true" aria-label="Gallery image preview">
+        <button class="lightbox__close" type="button" aria-label="Close" data-lightbox-close>×</button>
+
+        <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Previous image">‹</button>
+        <img class="lightbox__img" id="lightboxImg" alt="">
+        <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Next image">›</button>
+
+        <div class="lightbox__caption" id="lightboxCaption"></div>
+    </div>
+    </div>
+    <!-- FIXED CALL BUTTON -->
+    <a
+    href="tel:+491632242611"
+    class="fixed-call-btn"
+    aria-label="Call Lions Aufbereitung"
+    >
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2
+        19.86 19.86 0 0 1-8.63-3.07
+        19.5 19.5 0 0 1-6-6
+        19.86 19.86 0 0 1-3.07-8.67
+        A2 2 0 0 1 4.11 2h3
+        a2 2 0 0 1 2 1.72
+        12.34 12.34 0 0 0 .7 2.81
+        a2 2 0 0 1-.45 2.11L8.09 9.91
+        a16 16 0 0 0 6 6l1.27-1.27
+        a2 2 0 0 1 2.11-.45
+        12.34 12.34 0 0 0 2.81.7
+        A2 2 0 0 1 22 16.92z"/>
+    </svg>
+    </a>
+
+    <script src="velvet-glove.js"></script>
+</body>
+</html>
